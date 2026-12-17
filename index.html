@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2a0509">
+<title>روليت</title>
+<style>
+  html,body{margin:0;min-height:100%;background:#170306;}
+  body{
+    font-family:"Noto Sans Arabic","Tajawal","Cairo","Segoe UI",system-ui,-apple-system,sans-serif;
+    -webkit-tap-highlight-color:transparent;color:#ffe6a8;
+    background:
+      radial-gradient(70% 42% at 50% -6%,rgba(255,196,96,.30),rgba(255,196,96,0) 68%),
+      radial-gradient(50% 30% at 12% 6%,rgba(255,170,80,.16),rgba(255,170,80,0) 70%),
+      radial-gradient(50% 30% at 88% 6%,rgba(255,170,80,.16),rgba(255,170,80,0) 70%),
+      radial-gradient(90% 60% at 50% 108%,rgba(120,10,26,.85),rgba(60,4,12,0) 70%),
+      linear-gradient(180deg,#3a0710 0%,#26040b 46%,#120206 100%);
+    background-attachment:fixed;
+  }
+  body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:radial-gradient(circle at 50% 50%,rgba(255,220,170,.055) 0 1px,rgba(0,0,0,0) 1.7px);
+    background-size:4px 4px;opacity:.6;}
+  body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:radial-gradient(120% 80% at 50% 40%,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%);}
+  .wrap{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;
+    justify-content:flex-start;padding:18px 12px 26px;box-sizing:border-box;}
+  #game{width:100%;max-width:400px;}
+</style></head>
+<body><div class="wrap">
+  <div id="game"></div>
+</div>
+<script src="engine.js"></script>
+<script src="strings.js"></script>
+<script src="api-client.js"></script>
+<script src="app.js"></script>
+</body></html>
